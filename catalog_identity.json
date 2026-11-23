@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "City of Lost Children, The",
+    "id": "SLES-00170",
+    "boot_exe": "SLES_001.70"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "Europe",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "City of Lost Children, The (Europe) (En,Es,It).cue",
+    "bin_name": "City of Lost Children, The (Europe) (En,Es,It) (Track 1).bin",
+    "track_counts": [
+      2
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 327264336,
+      "md5": "573b5993fa96807c37eacbc88ead579d",
+      "sha1": "34521ec52b4ed319644ea9befc2a9e903f392c57",
+      "crc32": "71ae6138"
+    },
+    "disc_fp": "cfdf0d018d3f0927e0c1b93588003e2f0c83108d02ce67088de5102fca272231"
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x80044CEC",
+    "text_size": "0x0006B800",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 863,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

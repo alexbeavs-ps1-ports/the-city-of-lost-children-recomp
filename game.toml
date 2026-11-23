@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "City of Lost Children, The"
+id = "SLES-00170"
+players = 1
+exe = "disc/SLES_001.70"
+disc = "disc/City of Lost Children, The (Europe) (En,Es,It).cue"
+discs = ["disc/City of Lost Children, The (Europe) (En,Es,It).cue"]
+disc_serials = ["SLES-00170"]
+load_address = "0x80010000"
+entry_pc = "0x80044CEC"
+text_size = "0x0006B800"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "City of Lost Children, The (Europe) (En,Es,It) (Track 1).bin"
+cue_name = "City of Lost Children, The (Europe) (En,Es,It).cue"
+boot_exe = "SLES_001.70"
+known_sizes = [327264336]
+known_md5 = [
+  "573b5993fa96807c37eacbc88ead579d",
+]
+known_sha1 = [
+  "34521ec52b4ed319644ea9befc2a9e903f392c57",
+]
+known_crc32 = [
+  "71ae6138",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH5552.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "City of Lost Children, The Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 2
+required_disc_fp = "cfdf0d018d3f0927e0c1b93588003e2f0c83108d02ce67088de5102fca272231"

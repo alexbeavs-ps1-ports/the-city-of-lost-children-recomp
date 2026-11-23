@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "the-city-of-lost-children-psx",
+  "name": "City of Lost Children, The",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "the-city-of-lost-children-recomp",
+  "rom_identity": {
+    "crc32": [
+      "71ae6138"
+    ],
+    "md5": [
+      "573b5993fa96807c37eacbc88ead579d"
+    ],
+    "sha1": [
+      "34521ec52b4ed319644ea9befc2a9e903f392c57"
+    ],
+    "disc_serials": [
+      "SLES-00170"
+    ],
+    "sizes": [
+      327264336
+    ],
+    "filenames": [
+      "City of Lost Children, The (Europe) (En,Es,It).cue",
+      "City of Lost Children, The (Europe) (En,Es,It) (Track 1).bin"
+    ],
+    "track_counts": [
+      2
+    ],
+    "disc_fps": [
+      "cfdf0d018d3f0927e0c1b93588003e2f0c83108d02ce67088de5102fca272231"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH5552.BIN",
+    "profile": "SCPH5552",
+    "crc32": [
+      "d786f0b9"
+    ],
+    "md5": [
+      "32736f17079d0b2b7024407c39bd3050"
+    ],
+    "sha1": [
+      "f6bc2d1f5eb6593de7d089c425ac681d6fffd3f0"
+    ],
+    "sha256": [
+      "1faaa18fa820a0225e488d9f086296b8e6c46df739666093987ff7d8fd352c09"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH5552.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/the-city-of-lost-children-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "the-city-of-lost-children-*-windows-x64.zip",
+      "linux-x64": "the-city-of-lost-children-*-linux-x64.zip",
+      "macos-arm64": "the-city-of-lost-children-*-macos-arm64.zip",
+      "macos-x64": "the-city-of-lost-children-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "the_city_of_lost_children.exe",
+    "linux": "the_city_of_lost_children",
+    "macos": "the_city_of_lost_children"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/the-city-of-lost-children-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

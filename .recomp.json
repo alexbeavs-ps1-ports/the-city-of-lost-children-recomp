@@ -1,0 +1,13 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "City of Lost Children, The",
+  "system": "PS1",
+  "type": "recomp",
+  "toolchain": "psxrecomp",
+  "status": "exploring",
+  "project": "the-city-of-lost-children-recomp",
+  "original": {
+    "region": "Europe",
+    "serial": "SLES-00170"
+  }
+}
